@@ -1,3 +1,8 @@
+## Team Information
+- Name: Risa Yoshida, Yuko Takae
+- Andrew ID: ryoshida, ytakae
+- Team: Team 9
+
 # Security Awareness Coach
 AI-powered security training app for phishing awareness.
 

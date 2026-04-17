@@ -1,5 +1,7 @@
-"""Security Awareness Coach"""
-"""Note: This Python code was written with the help of Cursor, aligned with the project instructions."""
+"""Security Awareness Coach.
+
+Note: This Python code was written with the help of Cursor, aligned with the project instructions.
+"""
 
 from __future__ import annotations
 
